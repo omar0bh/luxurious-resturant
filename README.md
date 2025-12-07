@@ -1,70 +1,159 @@
-# Getting Started with Create React App
+# Luxe Restaurant Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A complete, responsive restaurant platform built with React featuring a public website, user account system, and admin dashboard.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+### Public Website
+- **Home**: Hero section with call-to-action buttons
+- **Menu**: Browse dishes with filtering by category and dietary preferences
+- **Dish Details**: View detailed information including nutrition and allergens
+- **Reservations**: Book tables with date/time selection
+- **Online Ordering**: Order for delivery or pickup
+- **About**: Restaurant story and team information
+- **Contact**: Contact form and restaurant information
 
-### `npm start`
+### Admin-Only System
+- Secure admin authentication (no public user accounts)
+- Three-factor login (username, password, security code)
+- Complete restaurant management dashboard
+- Order and reservation management
+- Customer database tracking
+- Real-time analytics and reporting
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Admin Dashboard
+- Overview with KPIs (revenue, bookings, occupancy)
+- Booking management
+- Menu and dish management
+- Table management
+- Staff management
+- Reports and analytics
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech Stack
 
-### `npm test`
+- **Frontend**: React 19, React Router DOM
+- **HTTP Client**: Axios
+- **Styling**: Custom CSS with responsive design
+- **State Management**: React Context API
+- **Authentication**: JWT (localStorage-based)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Getting Started
 
-### `npm run build`
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Installation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. Clone the repository
+```bash
+git clone <repository-url>
+cd luxurious-stor
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Install dependencies
+```bash
+npm install
+```
 
-### `npm run eject`
+3. Start the development server
+```bash
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The app will open at [http://localhost:3000](http://localhost:3000)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Available Scripts
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- `npm start` - Run development server
+- `npm build` - Build for production
+- `npm test` - Run tests
+- `npm eject` - Eject from Create React App
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Project Structure
 
-## Learn More
+```
+src/
+├── components/
+│   └── Layout/
+│       ├── Header.js
+│       ├── Header.css
+│       ├── Footer.js
+│       └── Footer.css
+├── context/
+│   └── AuthContext.js
+├── pages/
+│   ├── Home.js
+│   ├── Menu.js
+│   ├── DishDetail.js
+│   ├── Reservations.js
+│   ├── Orders.js
+│   ├── About.js
+│   ├── Contact.js
+│   ├── Auth/
+│   │   ├── Login.js
+│   │   └── Register.js
+│   ├── User/
+│   │   └── Dashboard.js
+│   └── Admin/
+│       └── Dashboard.js
+├── App.js
+├── App.css
+└── index.js
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Mock Data
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Currently, the app uses mock data for demonstration. To connect to a real backend:
 
-### Code Splitting
+1. Update API endpoints in each component
+2. Replace mock authentication with real JWT handling
+3. Implement proper error handling
+4. Add loading states
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Authentication
 
-### Analyzing the Bundle Size
+**Admin Credentials:**
+- URL: http://localhost:3000/admin/login
+- Username: admin
+- Password: Admin@2024!
+- Security Code: 123456
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+**Note:** There are NO public user accounts. Only admins can log in to manage the restaurant.
 
-### Making a Progressive Web App
+## Next Steps
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+To build a production-ready application:
 
-### Advanced Configuration
+1. **Backend Development**
+   - Set up Node.js/Express server
+   - Implement PostgreSQL/MongoDB database
+   - Create REST APIs for all features
+   - Add JWT authentication
+   - Integrate payment gateway (Stripe/PayPal)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+2. **Enhanced Features**
+   - Real-time booking availability
+   - Email/SMS notifications
+   - Payment processing
+   - Image uploads
+   - Multi-language support
+   - Advanced search and filters
 
-### Deployment
+3. **Security**
+   - HTTPS/TLS
+   - Input validation
+   - Rate limiting
+   - CSRF protection
+   - SQL injection prevention
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+4. **Deployment**
+   - CI/CD pipeline
+   - Docker containerization
+   - Cloud hosting (AWS/Azure/GCP)
+   - CDN for static assets
+   - Database backups
 
-### `npm run build` fails to minify
+## License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+MIT

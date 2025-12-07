@@ -1,0 +1,80 @@
+.about-header {
+  background: #1a1a1a;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about-header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.about-section {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.about-content h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #d4af37;
+}
+
+.about-content p {
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #555;
+}
+
+.team-section, .values-section {
+  padding: 60px 0;
+}
+
+.team-section h2, .values-section h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #d4af37;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.team-member {
+  text-align: center;
+  padding: 30px;
+}
+
+.team-member h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.team-member .role {
+  color: #d4af37;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+
+.value-card {
+  text-align: center;
+  padding: 25px;
+}
+
+.value-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}

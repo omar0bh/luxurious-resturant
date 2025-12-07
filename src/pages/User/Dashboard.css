@@ -1,0 +1,60 @@
+.dashboard-header {
+  background: #1a1a1a;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.dashboard-header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 60px 0;
+}
+
+.dashboard-section {
+  padding: 30px;
+}
+
+.dashboard-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #d4af37;
+}
+
+.profile-info p {
+  margin-bottom: 12px;
+  color: #555;
+}
+
+.profile-info button {
+  margin-top: 15px;
+}
+
+.booking-item, .order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.booking-item:last-child, .order-item:last-child {
+  border-bottom: none;
+}
+
+.booking-item p, .order-item p {
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.status {
+  text-transform: capitalize;
+  color: #d4af37;
+  font-weight: 600;
+}

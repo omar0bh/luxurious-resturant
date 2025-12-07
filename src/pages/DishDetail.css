@@ -1,0 +1,101 @@
+.dish-detail {
+  padding: 40px 0;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 30px;
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.detail-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.detail-info h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.detail-info .price {
+  font-size: 32px;
+  color: #d4af37;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.badges {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  padding: 6px 12px;
+  background: #f0f0f0;
+  border-radius: 20px;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.badge.dietary {
+  background: #d4af37;
+  color: white;
+}
+
+.badge.available {
+  background: #4caf50;
+  color: white;
+}
+
+.nutrition, .allergens {
+  margin-bottom: 25px;
+}
+
+.nutrition h3, .allergens h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.nutrition ul {
+  list-style: none;
+}
+
+.nutrition li {
+  padding: 5px 0;
+  color: #555;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .detail-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .actions {
+    flex-direction: column;
+  }
+}
